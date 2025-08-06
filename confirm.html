@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Confirm Payment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="confirm-bg">
+  <header>
+    <div class="logo-area">
+      <img src="gg.png" alt="College Logo" />
+      <h1>UNIVERSITY</h1>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">About</a>
+      <a href="#">Support</a>
+    </nav>
+  </header>
+
+  <section class="alert">
+    🔔 The fees have been changed from ₹45,000 to ₹50,000.
+  </section>
+
+  <main class="main-content">
+    <div class="card">
+      <h2>Confirm Payment</h2>
+      <p><strong>Name:</strong> <span id="confirmName"></span></p>
+      <p><strong>Amount to Pay:</strong> ₹<span id="confirmAmount"></span></p>
+      <div class="btn-group">
+        <button onclick="goToReceipt()">Proceed to Pay</button>
+        <button class="outline" onclick="window.history.back()">Edit Amount</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>📞 Support: support@UNIVERSITY.edu | +91 12345 67890</p>
+      <p>💳 Payment Note: Ensure all dues are cleared before the deadline.</p>
+      <p class="copy">&copy; at SR</p>
+    </div>
+  </footer>
+
+  <script>
+    const student = JSON.parse(localStorage.getItem("student"));
+    const amount = localStorage.getItem("paymentAmount");
+
+    document.getElementById("confirmName").textContent = student.name;
+    document.getElementById("confirmAmount").textContent = amount;
+
+    function goToReceipt() {
+      window.location.href = "receipt.html";
+    }
+  </script>
+</body>
+</html>

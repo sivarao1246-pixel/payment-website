@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fees Payment Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="index-bg">
+  <header>
+    <div class="logo-area">
+      <img src="gg.png" alt="College Logo" />
+      <h1>UNIVERSITY</h1>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Support</a>
+    </nav>
+  </header>
+
+  <section class="alert">
+    🔔 The fees have been changed from ₹45,000 to ₹50,000.
+  </section>
+  <section class="hint">
+    Enter any Register number 
+  </section>
+
+  <main class="main-content index-page">
+    <h1 style="font-size: 50px;">Fees Payment Portal</h1>
+
+    <div class="card">
+      <label for="regNo">Enter Registration Number :</label>
+      <br></br>
+      <div class="input-row">
+        <input type="text" id="regNo" placeholder="e.g. 2023CS001" />
+        <button id="getDetailsBtn" type="button">Get Details</button>
+      </div>
+    </div>
+
+    <div class="card hidden" id="studentInfo">
+      <h3>Student Details</h3>
+      <div class="info"></div>
+      <div class="input-row">
+        <input type="number" id="payAmount" placeholder="Enter amount to pay" />
+        <button id="proceedBtn" type="button">Proceed</button>
+      </div>
+    </div>
+</main>
+
+  <footer>
+    <div class="footer-content">
+      <p>📞 Support: support@UNIVERSITY.edu | +91 12345 67890</p>
+      <p>💳 Payment Note: Ensure all dues are cleared before the deadline.</p>
+      <p class="copy">&copy; at SR</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

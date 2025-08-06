@@ -1,0 +1,159 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #003366;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  height: 100px;
+}
+
+.logo-area img {
+  height: 80px;
+  margin-right: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.alert {
+  background-color: #ffcc00;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.hint {
+  background-color: #f47c53;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 60vh;
+}
+
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.student-pic {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.outline {
+  background: none;
+  color: #0066cc;
+  border: 1px solid #0066cc;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.hidden {
+  display: none;
+}
+
+.footer-content {
+  background: #222;
+  color: #ccc;
+  padding: 20px;
+  text-align: left;
+  position: relative;
+}
+
+.footer-content .copy {
+  position: absolute;
+  right: 20px;
+  bottom: 10px;
+  color: white;
+}
+
+.index-bg {
+  background: url('cc.jpg') no-repeat center center/cover;
+  background-color: rgba(255,255,255,0.5);
+  background-blend-mode: overlay;
+}
+
+.confirm-bg {
+  background: url('dd.jpg') no-repeat center center/cover;
+  background-color: rgba(255,255,255,0.5);
+  background-blend-mode: overlay;
+}
+
+.receipt-bg {
+  background: url('ff.jpg') no-repeat center center/cover;
+  background-color: rgba(255,255,255,0.5);
+  background-blend-mode: overlay;
+}
+
+
+.index-page {
+  margin-top: 50px;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-row input[type="text"],
+.input-row input[type="number"] {
+  flex: 1;
+  margin: 0;
+}
+
+.input-row button {
+  flex-shrink: 0;
+  margin: 0;
+  height: 40px;
+}
