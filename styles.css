@@ -157,3 +157,33 @@ button:hover {
   margin: 0;
   height: 40px;
 }
+
+/* Performance/accessibility optimizations - visual design intentionally unchanged. */
+img {
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid #0066cc;
+  outline-offset: 2px;
+}
+
+@media print {
+  header,
+  .alert,
+  nav,
+  footer {
+    display: none;
+  }
+
+  .receipt-bg {
+    background: white;
+  }
+}
